@@ -1,0 +1,231 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 01:51+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+#: tracking/models.py:24 tracking/templates/tracking/dashboard.html:121
+msgid "Active"
+msgstr "نشطة"
+
+#: tracking/models.py:25 tracking/templates/tracking/dashboard.html:122
+msgid "Maintenance"
+msgstr "صيانة"
+
+#: tracking/models.py:26 tracking/templates/tracking/dashboard.html:123
+msgid "Inactive"
+msgstr "خارج الخدمة"
+
+#: tracking/models.py:60
+msgid "Ordered list of [latitude, longitude] points"
+msgstr "قائمة مرتبة من نقاط [خط العرض، خط الطول]"
+
+#: tracking/models.py:90 tracking/templates/tracking/dashboard.html:124
+msgid "Morning pickup"
+msgstr "رحلة صباحية"
+
+#: tracking/models.py:91 tracking/templates/tracking/dashboard.html:125
+msgid "Afternoon drop-off"
+msgstr "رحلة عودة"
+
+#: tracking/models.py:101 tracking/templates/tracking/dashboard.html:115
+msgid "Scheduled"
+msgstr "مجدولة"
+
+#: tracking/models.py:102 tracking/templates/tracking/dashboard.html:116
+msgid "En route"
+msgstr "في الطريق"
+
+#: tracking/models.py:103 tracking/templates/tracking/dashboard.html:117
+msgid "Arrived at school"
+msgstr "وصلت المدرسة"
+
+#: tracking/models.py:104 tracking/templates/tracking/dashboard.html:118
+msgid "Completed"
+msgstr "مكتملة"
+
+#: tracking/models.py:105 tracking/models.py:174
+#: tracking/templates/tracking/dashboard.html:119
+msgid "Delayed"
+msgstr "متأخرة"
+
+#: tracking/models.py:106 tracking/templates/tracking/dashboard.html:120
+msgid "Cancelled"
+msgstr "ملغاة"
+
+#: tracking/models.py:172
+msgid "Entered school zone"
+msgstr "دخول نطاق المدرسة"
+
+#: tracking/models.py:173
+msgid "Left school zone"
+msgstr "خروج من نطاق المدرسة"
+
+#: tracking/models.py:175
+msgid "GPS signal lost"
+msgstr "انقطاع إشارة GPS"
+
+#: tracking/models.py:176
+msgid "Unusual stop"
+msgstr "توقف غير معتاد"
+
+#: tracking/models.py:183
+msgid "Info"
+msgstr "معلومة"
+
+#: tracking/models.py:184
+msgid "Warning"
+msgstr "تحذير"
+
+#: tracking/models.py:185
+msgid "Critical"
+msgstr "حرج"
+
+#: tracking/templates/tracking/dashboard.html:7
+#: tracking/templates/tracking/dashboard.html:15
+msgid "School Bus Tracking Control Center"
+msgstr "مركز تتبع حافلات المدارس"
+
+#: tracking/templates/tracking/dashboard.html:14
+msgid "Live fleet operations demo"
+msgstr "عرض تجريبي مباشر لتشغيل الأسطول"
+
+#: tracking/templates/tracking/dashboard.html:17
+msgid "Language switcher"
+msgstr "مبدل اللغة"
+
+#: tracking/templates/tracking/dashboard.html:34
+msgid "Fleet summary"
+msgstr "ملخص الأسطول"
+
+#: tracking/templates/tracking/dashboard.html:36
+msgid "Total buses"
+msgstr "إجمالي الحافلات"
+
+#: tracking/templates/tracking/dashboard.html:40
+msgid "GPS-active buses"
+msgstr "حافلات GPS النشطة"
+
+#: tracking/templates/tracking/dashboard.html:44
+msgid "Live trips"
+msgstr "الرحلات المباشرة"
+
+#: tracking/templates/tracking/dashboard.html:48
+msgid "Open alerts"
+msgstr "التنبيهات المفتوحة"
+
+#: tracking/templates/tracking/dashboard.html:57
+msgid "Live map"
+msgstr "الخريطة المباشرة"
+
+#: tracking/templates/tracking/dashboard.html:58
+msgid "Simulated GPS positions, routes, stops, and school geofence"
+msgstr "مواقع GPS محاكاة والمسارات ونقاط الوقوف والنطاق الجغرافي للمدرسة"
+
+#: tracking/templates/tracking/dashboard.html:60
+msgid "Live"
+msgstr "مباشر"
+
+#: tracking/templates/tracking/dashboard.html:62
+msgid "Fleet tracking map"
+msgstr "خريطة تتبع الأسطول"
+
+#: tracking/templates/tracking/dashboard.html:67
+msgid "Fleet status"
+msgstr "حالة الأسطول"
+
+#: tracking/templates/tracking/dashboard.html:71
+msgid "Operational alerts"
+msgstr "التنبيهات التشغيلية"
+
+#: tracking/templates/tracking/dashboard.html:80
+msgid "Current trips"
+msgstr "الرحلات الحالية"
+
+#: tracking/templates/tracking/dashboard.html:81
+msgid "Dispatch state, schedules, and passenger counts"
+msgstr "حالة الإرسال والجداول وأعداد الركاب"
+
+#: tracking/templates/tracking/dashboard.html:88
+msgid "Bus"
+msgstr "الحافلة"
+
+#: tracking/templates/tracking/dashboard.html:89
+#: tracking/templates/tracking/dashboard.html:109
+msgid "Route"
+msgstr "المسار"
+
+#: tracking/templates/tracking/dashboard.html:90
+msgid "Trip type"
+msgstr "نوع الرحلة"
+
+#: tracking/templates/tracking/dashboard.html:91
+msgid "Schedule"
+msgstr "الجدول"
+
+#: tracking/templates/tracking/dashboard.html:92
+#: tracking/templates/tracking/dashboard.html:110
+msgid "Passengers"
+msgstr "الركاب"
+
+#: tracking/templates/tracking/dashboard.html:93
+msgid "Status"
+msgstr "الحالة"
+
+#: tracking/templates/tracking/dashboard.html:104
+msgid "No GPS signal"
+msgstr "لا توجد إشارة GPS"
+
+#: tracking/templates/tracking/dashboard.html:105
+msgid "s ago"
+msgstr " ثانية مضت"
+
+#: tracking/templates/tracking/dashboard.html:106
+msgid "min ago"
+msgstr " دقيقة مضت"
+
+#: tracking/templates/tracking/dashboard.html:107
+msgid "Driver"
+msgstr "السائق"
+
+#: tracking/templates/tracking/dashboard.html:108
+msgid "Speed"
+msgstr "السرعة"
+
+#: tracking/templates/tracking/dashboard.html:111
+msgid "km/h"
+msgstr "كم/س"
+
+#: tracking/templates/tracking/dashboard.html:112
+msgid "No open alerts"
+msgstr "لا توجد تنبيهات مفتوحة"
+
+#: tracking/templates/tracking/dashboard.html:113
+msgid "No live trips at the moment"
+msgstr "لا توجد رحلات مباشرة حاليًا"
+
+#: tracking/templates/tracking/dashboard.html:114
+msgid "No buses available"
+msgstr "لا توجد حافلات متاحة"
+
+#: tracking/templates/tracking/dashboard.html:126
+msgid "School"
+msgstr "المدرسة"
+
+#: tracking/templates/tracking/dashboard.html:127
+msgid "School geofence"
+msgstr "النطاق الجغرافي للمدرسة"

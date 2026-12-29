@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: school_bus_tracker_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: school_bus_tracker
+      POSTGRES_USER: school_demo
+      POSTGRES_PASSWORD: school_demo
+    ports:
+      - "5433:5432"
+    volumes:
+      - school_bus_tracker_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U school_demo -d school_bus_tracker"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  school_bus_tracker_pgdata:

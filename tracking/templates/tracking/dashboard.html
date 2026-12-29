@@ -1,0 +1,133 @@
+{% load i18n static %}
+<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_BIDI %}rtl{% else %}ltr{% endif %}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% trans "School Bus Tracking Control Center" %}</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="{% static 'tracking/css/dashboard.css' %}">
+</head>
+<body>
+<header class="topbar">
+    <div>
+        <p class="eyebrow">{% trans "Live fleet operations demo" %}</p>
+        <h1>{% trans "School Bus Tracking Control Center" %}</h1>
+    </div>
+    <div class="language-switch" aria-label="{% trans 'Language switcher' %}">
+        <form method="post" action="{% url 'set_language' %}">
+            {% csrf_token %}
+            <input type="hidden" name="language" value="en">
+            <input type="hidden" name="next" value="{{ request.path }}">
+            <button class="lang-btn {% if LANGUAGE_CODE == 'en' %}active{% endif %}" type="submit">English</button>
+        </form>
+        <form method="post" action="{% url 'set_language' %}">
+            {% csrf_token %}
+            <input type="hidden" name="language" value="ar">
+            <input type="hidden" name="next" value="{{ request.path }}">
+            <button class="lang-btn {% if LANGUAGE_CODE == 'ar' %}active{% endif %}" type="submit">العربية</button>
+        </form>
+    </div>
+</header>
+
+<main class="page-shell">
+    <section class="stats-grid" aria-label="{% trans 'Fleet summary' %}">
+        <article class="stat-card">
+            <span class="stat-label">{% trans "Total buses" %}</span>
+            <strong id="total-buses">0</strong>
+        </article>
+        <article class="stat-card online">
+            <span class="stat-label">{% trans "GPS-active buses" %}</span>
+            <strong id="active-buses">0</strong>
+        </article>
+        <article class="stat-card">
+            <span class="stat-label">{% trans "Live trips" %}</span>
+            <strong id="live-trips">0</strong>
+        </article>
+        <article class="stat-card warning">
+            <span class="stat-label">{% trans "Open alerts" %}</span>
+            <strong id="open-alerts">0</strong>
+        </article>
+    </section>
+
+    <section class="operations-grid">
+        <div class="map-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>{% trans "Live map" %}</h2>
+                    <p>{% trans "Simulated GPS positions, routes, stops, and school geofence" %}</p>
+                </div>
+                <span class="live-pill"><span></span>{% trans "Live" %}</span>
+            </div>
+            <div id="map" role="application" aria-label="{% trans 'Fleet tracking map' %}"></div>
+        </div>
+
+        <aside class="side-panel">
+            <section class="panel-section">
+                <h2>{% trans "Fleet status" %}</h2>
+                <div id="bus-list" class="bus-list"></div>
+            </section>
+            <section class="panel-section alerts-section">
+                <h2>{% trans "Operational alerts" %}</h2>
+                <div id="alert-list" class="alert-list"></div>
+            </section>
+        </aside>
+    </section>
+
+    <section class="trips-panel">
+        <div class="panel-heading compact">
+            <div>
+                <h2>{% trans "Current trips" %}</h2>
+                <p>{% trans "Dispatch state, schedules, and passenger counts" %}</p>
+            </div>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>{% trans "Bus" %}</th>
+                    <th>{% trans "Route" %}</th>
+                    <th>{% trans "Trip type" %}</th>
+                    <th>{% trans "Schedule" %}</th>
+                    <th>{% trans "Passengers" %}</th>
+                    <th>{% trans "Status" %}</th>
+                </tr>
+                </thead>
+                <tbody id="trips-body"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<script>
+window.I18N = {
+    noSignal: '{% trans "No GPS signal" %}',
+    secondsAgo: '{% trans "s ago" %}',
+    minutesAgo: '{% trans "min ago" %}',
+    driver: '{% trans "Driver" %}',
+    speed: '{% trans "Speed" %}',
+    route: '{% trans "Route" %}',
+    passengers: '{% trans "Passengers" %}',
+    kmh: '{% trans "km/h" %}',
+    noAlerts: '{% trans "No open alerts" %}',
+    noTrips: '{% trans "No live trips at the moment" %}',
+    noBuses: '{% trans "No buses available" %}',
+    scheduled: '{% trans "Scheduled" %}',
+    inProgress: '{% trans "En route" %}',
+    arrived: '{% trans "Arrived at school" %}',
+    completed: '{% trans "Completed" %}',
+    delayed: '{% trans "Delayed" %}',
+    cancelled: '{% trans "Cancelled" %}',
+    active: '{% trans "Active" %}',
+    maintenance: '{% trans "Maintenance" %}',
+    inactive: '{% trans "Inactive" %}',
+    pickup: '{% trans "Morning pickup" %}',
+    dropoff: '{% trans "Afternoon drop-off" %}',
+    school: '{% trans "School" %}',
+    geofence: '{% trans "School geofence" %}'
+};
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{% static 'tracking/js/dashboard.js' %}"></script>
+</body>
+</html>
